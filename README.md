@@ -2,4 +2,4 @@
 
 2. paste URL
 
->>get QR png on your desktop
+--> get QR png on your desktop
