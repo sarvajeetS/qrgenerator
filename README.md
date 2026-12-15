@@ -1,5 +1,5 @@
-Run the code in terminal
+1. Run the code in terminal
 
-paste URL
+2. paste URL
 
-get QR png on your desktop
+>>get QR png on your desktop
